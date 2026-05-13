@@ -1,0 +1,8 @@
+build/
+cmake-build-*/
+*.bin
+*.gguf
+models/*.bin
+.DS_Store
+*.o
+*.obj
